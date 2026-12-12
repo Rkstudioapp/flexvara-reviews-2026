@@ -19,9 +19,9 @@
   --pro-bg: #f1f8f5;
   --pro-border: #b7decb;
   --pro-color: #166534;
-  --con-bg: #fdf6f2;
-  --con-border: #efcbbd;
-  --con-color: #9a3412;
+  --benefit-bg: #f0f6f5;
+  --benefit-border: #b6d1cb;
+  --benefit-color: #245953;
   --border-light: #d7e2df;
   --shadow-sm: 0 2px 8px rgba(20, 42, 39, 0.06);
   --shadow-md: 0 10px 30px rgba(20, 42, 39, 0.08);
@@ -536,8 +536,8 @@ section[id] {
   border: 1px solid var(--border-light);
 }
 
-/* Pros and Cons */
-.pros-cons-grid {
+/* Pros and Key Benefits */
+.benefits-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
@@ -554,9 +554,9 @@ section[id] {
   border-color: var(--pro-border);
 }
 
-.cons-box {
-  background-color: var(--con-bg);
-  border-color: var(--con-border);
+.benefits-box {
+  background-color: var(--benefit-bg);
+  border-color: var(--benefit-border);
 }
 
 .review-box h3 {
@@ -584,13 +584,13 @@ section[id] {
   color: #ffffff;
 }
 
-.cons-box .box-icon {
-  background-color: var(--con-color);
+.benefits-box .box-icon {
+  background-color: var(--benefit-color);
   color: #ffffff;
 }
 
 .check-list,
-.cross-list {
+.benefit-list {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -599,7 +599,7 @@ section[id] {
 }
 
 .check-list li,
-.cross-list li {
+.benefit-list li {
   position: relative;
   padding-left: 1.65rem;
   color: var(--text-secondary);
@@ -615,12 +615,12 @@ section[id] {
   font-weight: 700;
 }
 
-.cross-list li::before {
-  content: "\2715";
+.benefit-list li::before {
+  content: "\2605";
   position: absolute;
   left: 0;
   top: 0;
-  color: var(--con-color);
+  color: var(--benefit-color);
   font-weight: 700;
 }
 
@@ -1047,7 +1047,7 @@ section[id] {
   .hero-grid,
   .editorial-grid,
   .ingredients-layout,
-  .pros-cons-grid,
+  .benefits-grid,
   .testimonials-grid,
   .pricing-grid {
     grid-template-columns: 1fr;
